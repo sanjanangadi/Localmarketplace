@@ -1,0 +1,47 @@
+:root{--bg:#f4f6fb;--surface:#fff;--ink:#1b2140;--muted:#5d6486;--indigo:#6b0f2e;--turmeric:#f0a52b;--madder:#b3362f;--line:#d9dcea;--onind:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10142b;--surface:#1a2040;--ink:#eef0fa;--muted:#a3a9cc;--indigo:#2a0613;--line:#303861}}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Hind,"Noto Sans Kannada",system-ui,sans-serif}
+h1,h2,h3{font-family:Bitter,Georgia,serif;margin:0;line-height:1.2}
+header{background:var(--indigo);color:var(--onind);background-image:radial-gradient(circle at 12px 12px,rgba(227,167,47,.35) 2px,transparent 3px);background-size:24px 24px}
+.top{max-width:1000px;margin:auto;padding:18px 16px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.top h1{font-size:28px;font-weight:800}
+.top p{margin:2px 0 0;opacity:.85;font-size:14px}
+nav{max-width:1000px;margin:auto;padding:0 16px;display:flex;gap:4px;overflow-x:auto}
+nav button{background:none;border:0;color:var(--onind);opacity:.75;padding:10px 14px;font:600 15px Hind,sans-serif;border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+nav button[aria-selected=true]{opacity:1;border-color:var(--turmeric)}
+.lang select{width:auto;background:transparent;color:var(--turmeric);border:1px solid var(--turmeric);border-radius:20px;padding:6px 12px;font:600 14px Hind,"Noto Sans Kannada"}
+.lang option{color:#1b2140}
+.lang button{background:transparent;border:1px solid var(--turmeric);color:var(--turmeric);padding:6px 12px;border-radius:20px;font:600 14px Hind;cursor:pointer}
+main{max-width:1000px;margin:auto;padding:18px 16px 60px}
+.filters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px;margin-bottom:16px}
+@media(max-width:600px){.filters{grid-template-columns:1fr}}
+input,select,textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);font:inherit}
+label{display:block;font-weight:600;font-size:14px;margin:12px 0 4px}
+:focus-visible{outline:3px solid var(--turmeric);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden;cursor:pointer;text-align:left;padding:0;color:inherit;font:inherit}
+.card .ph,.ph{height:150px;display:grid;place-items:center;font-size:56px;background-size:cover;background-position:center}
+.card .b{padding:12px 14px}
+.card h3{font-size:18px}
+.tag{display:inline-block;font-size:13px;color:var(--muted)}
+.badge{display:inline-block;background:var(--turmeric);color:#2b1f00;font-size:12px;font-weight:600;padding:1px 8px;border-radius:10px;margin-left:6px}
+.pend{background:var(--madder);color:#fff}
+.btn{background:var(--indigo);color:#fff;border:0;padding:10px 18px;border-radius:6px;font:600 15px Hind;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.bad{background:var(--madder)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{background:var(--turmeric);color:#2b1f00}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;margin-bottom:14px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}
+dialog{border:0;border-radius:10px;max-width:560px;width:calc(100% - 24px);padding:0;background:var(--surface);color:var(--ink)}
+dialog::backdrop{background:rgba(10,14,35,.6)}
+.dl{padding:18px;max-height:85vh;overflow:auto}
+.prod{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:6px;z-index:9}
+.empty{color:var(--muted);padding:24px 0;text-align:center}
+.note{font-size:13px;color:var(--muted)}
+
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:64px;height:64px;border-radius:50%;background:#fbf1e1;object-fit:cover;border:2px solid var(--turmeric)}
